@@ -6,9 +6,28 @@ This repository brings together my core data analytics evidence, interview prepa
 ## Links & Pinned Work
 * **GitHub Profile:** [https://github.com/joemacKE](https://github.com/joemacKE)
 * **Pinned Capstone Repository:** [PesaPap Mobile Money Capstone (`plp-capstone-b-joseph-muga`)](https://github.com/joemacKE/plp-capstone-b-joseph-muga)
-* **Pinned Assignment Repository 1:** `[Add URL and title of Best Assignment 1, e.g., A2/A3 SQL & EDA Repository]`
-* **Pinned Assignment Repository 2:** `[Add URL and title of Best Assignment 2, e.g., A4/A5 Visualisation & Reporting Repository]`
-* **LinkedIn Capstone Post:** `[Add direct URL to your published LinkedIn capstone post with chart]`
+* **Pinned Assignment Repository 1:** 
+
+# PesaPap Growth Analytics
+https://github.com/joemacKE/plp-da-a7-pesapap-growth-analytics.git
+
+* **Pinned Assignment Repository 2:** 
+
+# Student Performance EDA and Duka Board Visual Report
+
+https://github.com/joemacKE/plp-da-a4-student-eda-and-board-report.git
+
+* **Pinned Assignment Repository 3:** 
+
+# Duka Sales and Agent Clean-up
+
+https://github.com/joemacKE/plp-da-a3-duka-sales-and-agent-cleanup.git
+
+* **LinkedIn Capstone Post:**
+# LinkedIn Capstone Project Post
+
+https://lnkd.in/p/dsCC3pZf
+
 * **CV PDF:** [cv/Joseph_Muga_CV.pdf](cv/Joseph_Muga_CV.pdf)
 
 ## Career Pack Contents
